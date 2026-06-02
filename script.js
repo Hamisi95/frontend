@@ -1,6 +1,6 @@
 // ── CONFIG ──────────────────────────────────────
 // Replace this with your actual Render backend URL after deployment
-const API_BASE = "https://hamisi-portfolio-api.onrender.com";
+const API_BASE = "https://backend-3lt0.onrender.com";
 
 // ── NAV: scroll effect + mobile toggle ──────────
 const navbar = document.getElementById("navbar");
