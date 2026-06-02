@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">HM<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#qualifications">Qualifications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle">&#9776;</button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <p class="hero-tag">[ Data Scientist · Health Informatics · Cloud ]</p>
+      <h1 class="hero-name">HAMISI<br/><span>MAHIMBO</span></h1>
+      <p class="hero-desc">Final-year B.Sc. Data Science student at EASTC, Dar es Salaam. I turn raw health data into decisions that matter.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+    <div class="badge-container">
+        <div class="badge-ring"></div>
+        <img
+            src="images/Mahimbo Photo.jpeg"
+            alt="Mahimbo"
+            class="badge-photo">
+    </div>
+    <span class="badge-text">Available for<br>Opportunities
+    </span>
+
+</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-inner">
+      <div class="section-label">01 — About</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>Who I Am</h2>
+          <p>I'm a data science student with hands-on experience in health informatics systems — from GoTHoMIS to CTC2 databases. My internship at Mbezi Health Centre gave me ground-level exposure to real government data pipelines, patient records, and ICT infrastructure.</p>
+          <p>I build clean, meaningful data products and I'm actively growing my skills in Python, cloud platforms, and data visualisation.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card"><span class="stat-num" data-target="3">0</span><span class="stat-label">Years Study</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="6">0</span><span class="stat-label">Systems Used</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="5">0</span><span class="stat-label">Projects Built</span></div>
+          <div class="stat-card"><span class="stat-num" data-target="2">0</span><span class="stat-label">Cloud Platforms</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-inner">
+      <div class="section-label">02 — Skills</div>
+      <h2>What I Work With</h2>
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Filled by JS from backend -->
+        <div class="skill-loading">Loading skills from API...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUALIFICATIONS -->
+  <section id="qualifications">
+    <div class="section-inner">
+      <div class="section-label">03 — Qualifications</div>
+      <h2>Education & Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 – 2026</span>
+            <h3>B.Sc. Data Science</h3>
+            <p class="timeline-org">Eastern Africa Statistical Training Centre (EASTC) — Dar es Salaam</p>
+            <p>Core modules: Statistics, Machine Learning, Database Systems, Cloud Computing, Health Informatics.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos>
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 (Field Internship)</span>
+            <h3>ICT & Data Intern</h3>
+            <p class="timeline-org">Mbezi Health Centre — Dar es Salaam</p>
+            <p>Worked with GoTHoMIS, CTC2 Database, GePG, NHIF, CHF, and OPD systems. Supported data entry, reporting, and ICT maintenance for the facility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-inner">
+      <div class="section-label">04 — Projects</div>
+      <h2>Things I've Built</h2>
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Filled by JS from backend -->
+        <div class="skill-loading">Loading projects from API...</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-inner">
+      <div class="section-label">05 — Contact</div>
+      <h2>Let's Talk</h2>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p>I'm open to internships, freelance work, and full-time roles in data science, health informatics, or cloud development.</p>
+          <div class="contact-links">
+            <a href="mailto:hamisimahimbo95@gmail.com" class="contact-item">📧 hamisimahimbo95@gmail.com</a>
+            <a href="https://github.com/Hamisi95" target="_blank" class="contact-item">💻 github.com/Hamisi95</a>
+            <a href="https://linkedin.com/in/hamisi-mahimbo" target="_blank" class="contact-item">🔗 linkedin.com/in/hamisi-mahimbo</a>
+            <span class="contact-item">📍 Dar es Salaam, Tanzania</span>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <div id="formMsg" class="form-msg"></div>
+          <input type="text" id="fname" placeholder="Your Name" required />
+          <input type="email" id="femail" placeholder="Your Email" required />
+          <textarea id="fmessage" placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit" class="btn-primary" id="sendBtn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Built & deployed by Hamisi Mahimbo · 2026 · EASTC</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
